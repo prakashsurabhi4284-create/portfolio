@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 transition-colors duration-300">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tighter">SURABHI PRAKASH</span>
+            <div class="space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-24">
+        
+        <section id="about" class="flex flex-col md:flex-row items-center gap-12 pt-10">
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+                    Building digital <span class="text-blue-600">experiences</span> that matter.
+                </h1>
+                <p class="text-lg text-slate-600 max-w-xl">
+                    I'm <span class="font-semibold text-slate-900 text-lg">Surabhi Prakash</span>, a Software Engineer specialized in crafting high-performance web applications. I turn complex problems into elegant, user-friendly solutions.
+                </p>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="px-6 py-3 bg-slate-900 text-white rounded-full font-medium hover:bg-slate-800 transition shadow-lg">Get in touch</a>
+                   
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+                    <img src="https://lh3.googleusercontent.com/u/0/d/1hqCZ79horCUUAGZJbIjfR2unwXtkQAoK" 
+     alt="Profile" 
+     class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-12">
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold">Technical Skills</h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-md text-sm font-medium italic">React.js</span>
+                    <span class="px-3 py-1 bg-slate-200 text-slate-700 rounded-md text-sm font-medium italic">TypeScript</span>
+                    <span class="px-3 py-1 bg-slate-200 text-slate-700 rounded-md text-sm font-medium italic">Tailwind CSS</span>
+                    <span class="px-3 py-1 bg-slate-200 text-slate-700 rounded-md text-sm font-medium italic">Node.js</span>
+                    <span class="px-3 py-1 bg-slate-200 text-slate-700 rounded-md text-sm font-medium italic">Python</span>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold">Education</h2>
+                <div>
+                    <h3 class="font-semibold">Master of Computer Science(MCA)</h3>
+                    <p class="text-slate-500 italic">Mahatma Gandhi University • 2024 — 2026</p>
+                    <h3 class="font-semibold">B.S. Computer Science</h3>
+                    <p class="text-slate-500 italic">Kavitha Degree College • 2021 — 2024</p>
+                </div>
+            </div>
+        </section>
+
+       
+
+        <section id="contact" class="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 shadow-sm">
+            <div class="max-w-xl mx-auto text-center space-y-4 mb-10">
+                <h2 class="text-3xl font-bold">Let's work together</h2>
+                <p class="text-slate-500 italic">Have a project in mind? Reach out and let's build something extraordinary.</p>
+            </div>
+            <form class="max-w-lg mx-auto grid grid-cols-1 gap-4">
+                <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                <textarea rows="4" placeholder="Your Message" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                <button class="w-full py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all shadow-md">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-200 py-12 text-center text-slate-400 text-sm">
+        <p>&copy; 2026 JD Studio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
